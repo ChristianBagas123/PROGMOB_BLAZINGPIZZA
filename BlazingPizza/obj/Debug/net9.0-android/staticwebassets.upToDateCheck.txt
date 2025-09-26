@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\app.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza\wwwroot\index.html

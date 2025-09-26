@@ -1,0 +1,2 @@
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\bootstrap\bootstrap.min.css
+D:\Project PROGMOB\BlazingPizza\BlazingPizza\BlazingPizza.Shared\wwwroot\bootstrap\bootstrap.min.css.map
